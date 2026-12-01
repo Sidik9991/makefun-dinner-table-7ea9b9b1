@@ -101,6 +101,15 @@ const CANDIDATES: Candidate[] = [
     text: "Pineapple on pizza isn't the crime — putting it there and calling it Hawaiian is, because Hawaii never asked for this.",
     scores: [2, 1, 0, 2, 1],
   },
+  // --- Pass 3 challengers ---
+  {
+    // A real table fight (everyone swears the diagonal cut tastes better),
+    // and the punch reframes the cut as a failure, not an upgrade — but
+    // the take leans on a kitchen habit everyone already jokes about, so
+    // it is less fresh than the winner, and the sentence runs a little long.
+    text: "Cutting your sandwich diagonally doesn't make it taste better, it just makes the filling fall out with more confidence.",
+    scores: [2, 2, 1, 2, 1],
+  },
 ];
 
 function total(c: Candidate): number {
