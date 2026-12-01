@@ -2,3 +2,5 @@ makefun-keypair.json
 kit.tar.gz
 transcripts.tar.gz
 .tmp/
+kit/
+muse-usage.jsonl
